@@ -21,3 +21,6 @@ node --test tests/checks.test.mjs
 
 ## License
 MIT © 2026 FastMesh Research Collective
+
+## Benchmark
+- [`benchmark/`](benchmark/README.md) — OGIB-120: 120 synthetic manifest-level tamper cases with ground truth and a deterministic audit (`audit.py`). Run `python3 benchmark/evaluate.py benchmark/data`.
